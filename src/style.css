@@ -1,0 +1,140 @@
+/* yumd page style: black text on a white background. */
+:root { color-scheme: light; }
+html { background: #fff; }
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font-family: -apple-system, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  word-wrap: break-word;
+}
+.markdown-body {
+  box-sizing: border-box;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 40px 32px 80px;
+}
+.markdown-body > *:first-child { margin-top: 0 !important; }
+.markdown-body > *:last-child { margin-bottom: 0 !important; }
+
+p, blockquote, ul, ol, dl, table, pre, details, figure { margin: 0 0 16px; }
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 24px 0 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #000;
+}
+h1 { font-size: 2em; padding-bottom: .3em; border-bottom: 1px solid #d0d7de; }
+h2 { font-size: 1.5em; padding-bottom: .3em; border-bottom: 1px solid #d0d7de; }
+h3 { font-size: 1.25em; }
+h4 { font-size: 1em; }
+h5 { font-size: .875em; }
+h6 { font-size: .85em; color: #333; }
+
+a { color: #0550ae; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+strong { font-weight: 600; }
+
+hr {
+  height: 2px;
+  margin: 24px 0;
+  padding: 0;
+  border: 0;
+  background: #d0d7de;
+}
+
+ul, ol { padding-left: 2em; }
+li + li { margin-top: .25em; }
+li > p { margin-top: 16px; }
+ul ul, ul ol, ol ol, ol ul { margin-top: .25em; margin-bottom: 0; }
+li:has(> input[type="checkbox"]) { list-style: none; }
+li > input[type="checkbox"] { margin: 0 .4em .2em -1.4em; vertical-align: middle; }
+
+dt { font-weight: 600; margin-top: 16px; }
+dd { margin: 0 0 16px; padding-left: 16px; }
+
+blockquote {
+  margin-left: 0;
+  margin-right: 0;
+  padding: 0 1em;
+  color: #333;
+  border-left: .25em solid #d0d7de;
+}
+
+code, kbd, pre, samp {
+  font-family: ui-monospace, "JetBrains Mono", "Fira Code", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  font-size: 85%;
+}
+code {
+  padding: .2em .4em;
+  border-radius: 6px;
+  background: #f0f1f3;
+}
+pre {
+  padding: 16px;
+  overflow: auto;
+  line-height: 1.45;
+  border-radius: 6px;
+  background: #f6f8fa;
+}
+pre code {
+  padding: 0;
+  font-size: 100%;
+  white-space: pre;
+  background: transparent;
+  border-radius: 0;
+}
+kbd {
+  padding: 3px 5px;
+  border: 1px solid #d0d7de;
+  border-bottom-width: 2px;
+  border-radius: 6px;
+  background: #f6f8fa;
+}
+
+table {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  overflow: auto;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+th, td { padding: 6px 13px; border: 1px solid #d0d7de; }
+th { font-weight: 600; }
+tr:nth-child(2n) { background: #f6f8fa; }
+
+img, video { max-width: 100%; box-sizing: content-box; }
+
+/* Footnotes */
+.footnote-definition { font-size: .9em; margin-bottom: 8px; }
+.footnote-definition p { display: inline; }
+.footnote-definition-label { margin-right: .4em; }
+sup.footnote-reference { font-size: .75em; }
+
+/* GitHub alerts: > [!NOTE] */
+.markdown-alert-note, .markdown-alert-tip, .markdown-alert-important,
+.markdown-alert-warning, .markdown-alert-caution {
+  padding: 8px 16px;
+  color: #000;
+  border-left: .25em solid;
+}
+.markdown-alert-note { border-color: #0969da; }
+.markdown-alert-tip { border-color: #1a7f37; }
+.markdown-alert-important { border-color: #8250df; }
+.markdown-alert-warning { border-color: #9a6700; }
+.markdown-alert-caution { border-color: #cf222e; }
+
+::selection { background: #b6d7ff; }
+blockquote > :last-child { margin-bottom: 0; }
+blockquote[class^="markdown-alert-"] { padding-top: 8px; padding-bottom: 8px; }
+blockquote[class^="markdown-alert-"]::before { display: block; margin-bottom: 4px; font-weight: 600; }
+.markdown-alert-note::before { content: "Note"; color: #0969da; }
+.markdown-alert-tip::before { content: "Tip"; color: #1a7f37; }
+.markdown-alert-important::before { content: "Important"; color: #8250df; }
+.markdown-alert-warning::before { content: "Warning"; color: #9a6700; }
+.markdown-alert-caution::before { content: "Caution"; color: #cf222e; }

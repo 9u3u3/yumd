@@ -1,0 +1,15 @@
+[package]
+name = "yumd"
+version = "0.1.0"
+edition = "2024"
+description = "A plain native Markdown viewer: open a .md file in a window with one command"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/9u3u3/yumd"
+readme = "README.md"
+keywords = ["markdown", "viewer", "gui", "webkit", "desktop"]
+categories = ["command-line-utilities", "gui", "text-processing"]
+
+[dependencies]
+pulldown-cmark = "0.13.6"
+tao = "0.38.0"
+wry = "0.58.2"
